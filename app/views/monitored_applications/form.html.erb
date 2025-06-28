@@ -1,0 +1,9 @@
+<h1>Monitored application</h1>
+
+<%= simple_form_for @resource do |f| %>
+  <%= f.input :name %>
+  <%= f.input :url, as: :url %>
+  <%= f.input :http_method, collection: MonitoredApplication::HTTP_METHODS, selected: "GET" %>
+  <%= f.input :email, as: :email %>
+  <%= f.submit %>
+<% end %>

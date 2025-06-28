@@ -8,7 +8,7 @@
     <th>Email</th>
   </tr>
 
-  <% @monitored_applications.each do |r| %>
+  <% @resources.each do |r| %>
     <tr>
       <td><%= link_to r.name, r %></td>
       <td><%= r.email %></td>

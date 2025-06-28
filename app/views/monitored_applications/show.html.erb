@@ -2,25 +2,25 @@
 
 <div>
   <strong>Name:</strong>
-  <span><%= @monitored_application.name %></span>
+  <span><%= @resource.name %></span>
 </div>
 
 <div>
   <strong>URL:</strong>
-  <span><%= @monitored_application.url %></span>
+  <span><%= @resource.url %></span>
 </div>
 
 <div>
   <strong>HTTP method:</strong>
-  <span><%= @monitored_application.http_method %></span>
+  <span><%= @resource.http_method %></span>
 </div>
 
 <div>
   <strong>Email</strong>
-  <span><%= @monitored_application.email %></span>
+  <span><%= @resource.email %></span>
 </div>
 
 <div>
-  <%= link_to "Edit", edit_monitored_application_path(@monitored_application)  %>
-  <%= link_to "Destroy", @monitored_application, data: { turbo_method: :delete, turbo_confirm: "Are you sure?" } %>
+  <%= link_to "Edit", edit_monitored_application_path(@resource)  %>
+  <%= link_to "Destroy", @resource, data: { turbo_method: :delete, turbo_confirm: "Are you sure?" } %>
 </div>

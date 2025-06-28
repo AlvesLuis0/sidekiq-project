@@ -2,31 +2,33 @@ class MonitoredApplicationsController < ApplicationController
   before_action :set_monitored_application, only: [:show, :edit, :update, :destroy]
 
   def index
-    @monitored_applications = MonitoredApplication.all
+    @resources = MonitoredApplication.all
   end
 
   def show
   end
 
   def new
-    @monitored_application = MonitoredApplication.new
+    @resource = MonitoredApplication.new
+    render :form
   end
 
   def create
-    @monitored_application = MonitoredApplication.create!(monitored_application_params)
-    redirect_to @monitored_application, status: :created
+    @resource = MonitoredApplication.create!(monitored_application_params)
+    redirect_to @resource
   end
 
   def edit
+    render :form
   end
 
   def update
-    @monitored_application.update!(monitored_application_params)
-    redirect_to @monitored_application
+    @resource.update!(monitored_application_params)
+    redirect_to @resource
   end
 
   def destroy
-    @monitored_application.destroy!
+    @resource.destroy!
     redirect_to root_path, status: :see_other
   end
 
@@ -37,6 +39,6 @@ class MonitoredApplicationsController < ApplicationController
   end
 
   def set_monitored_application
-    @monitored_application = MonitoredApplication.find(params[:id])
+    @resource = MonitoredApplication.find(params[:id])
   end
 end
