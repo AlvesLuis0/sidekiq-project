@@ -14,7 +14,7 @@ class MonitoredApplicationsController < ApplicationController
 
   def create
     @monitored_application = MonitoredApplication.create!(monitored_application_params)
-    redirect_to @monitored_application
+    redirect_to @monitored_application, status: :created
   end
 
   def edit
@@ -27,6 +27,7 @@ class MonitoredApplicationsController < ApplicationController
 
   def destroy
     @monitored_application.destroy!
+    redirect_to root_path, status: :see_other
   end
 
   private
