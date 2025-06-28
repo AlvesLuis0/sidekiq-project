@@ -25,6 +25,10 @@ class MonitoredApplicationsController < ApplicationController
     redirect_to @monitored_application
   end
 
+  def destroy
+    @monitored_application.destroy!
+  end
+
   private
 
   def monitored_application_params

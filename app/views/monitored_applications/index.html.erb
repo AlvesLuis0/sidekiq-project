@@ -1,0 +1,17 @@
+<h1>All monitored applications</h1>
+
+<%= link_to "New", new_monitored_application_path %>
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Email</th>
+  </tr>
+
+  <% @monitored_applications.each do |r| %>
+    <tr>
+      <td><%= link_to r.name, r %></td>
+      <td><%= r.email %></td>
+    </tr>
+  <% end %>
+</table>
