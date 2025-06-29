@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-class InstantiateMonitoringService
+class GetMonitoringParamsService
   def initialize(monitored_application_id, url)
     @monitoring = Monitoring.new(monitored_application_id: monitored_application_id)
     @url = url
@@ -12,8 +12,7 @@ class InstantiateMonitoringService
     end
 
     @monitoring.timestamp = DateTime.now
-    @monitoring.validate!
-    @monitoring
+    @monitoring.to_h
   end
 
   def calculate_response_time

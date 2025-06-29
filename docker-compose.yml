@@ -1,0 +1,6 @@
+services:
+  redis:
+    container_name: redis
+    image: redis:8.2-m01-alpine
+    ports:
+      - "6379:6379"
