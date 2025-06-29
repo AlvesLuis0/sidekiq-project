@@ -12,6 +12,7 @@ class InstantiateMonitoringService
     end
 
     @monitoring.timestamp = DateTime.now
+    @monitoring.validate!
     @monitoring
   end
 
