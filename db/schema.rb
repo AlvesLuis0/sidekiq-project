@@ -14,7 +14,6 @@ ActiveRecord::Schema[8.0].define(version: 2025_06_28_233117) do
   create_table "monitored_applications", force: :cascade do |t|
     t.string "name"
     t.string "url"
-    t.string "http_method"
     t.string "email"
   end
 

@@ -35,7 +35,7 @@ class MonitoredApplicationsController < ApplicationController
   private
 
   def monitored_application_params
-    params.expect!(monitored_application: [:name, :url, :http_method, :email])
+    params.expect!(monitored_application: [:name, :url, :email])
   end
 
   def set_monitored_application
