@@ -6,7 +6,7 @@ class InstantiateMonitoringService
     @url = url
   end
 
-  def call
+  def call!
     calculate_response_time do
       get_response
     end
