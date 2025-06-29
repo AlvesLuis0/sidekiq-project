@@ -1,3 +1,5 @@
+require "sidekiq-scheduler"
+
 class MonitorApplicationsJob
   include Sidekiq::Job
 

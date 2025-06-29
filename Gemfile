@@ -61,3 +61,5 @@ gem "simple_form", "~> 5.3"
 gem "faraday", "~> 2.13"
 
 gem "sidekiq", "~> 8.0"
+
+gem "sidekiq-scheduler", "~> 6.0"

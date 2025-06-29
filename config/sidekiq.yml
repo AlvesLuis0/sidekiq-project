@@ -1,0 +1,5 @@
+:scheduler:
+  :schedule:
+    MonitorApplicationsJob:
+      every: '5 minutes'
+      description: This job monitors applications registered in batch
