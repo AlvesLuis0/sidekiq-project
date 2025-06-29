@@ -57,3 +57,5 @@ group :development do
 end
 
 gem "simple_form", "~> 5.3"
+
+gem "faraday", "~> 2.13"

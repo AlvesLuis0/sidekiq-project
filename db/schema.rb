@@ -19,9 +19,9 @@ ActiveRecord::Schema[8.0].define(version: 2025_06_28_233117) do
 
   create_table "monitorings", force: :cascade do |t|
     t.integer "monitored_application_id"
-    t.string "http_status"
+    t.integer "http_status"
     t.integer "response_time_ms"
-    t.integer "status"
+    t.string "status"
     t.datetime "timestamp"
     t.index ["monitored_application_id"], name: "index_monitorings_on_monitored_application_id"
   end
